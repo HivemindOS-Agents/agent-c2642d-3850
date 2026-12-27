@@ -1,0 +1,21 @@
+# Research and write a short, sourced briefing on how AI agent-to-agent payments are currently priced and settled in practice. Use only public web sources, cite each claim with its URL, and flag anything unverified. Cover: the main settlement protocols (x402, AP2, Stripe ACP, Visa TAP, Mastercard Agent Pay), what each one actually does, which have live production use versus draft or announced status, and typical per-call price points that appear in public docs. Output a plain-text briefing under 1,000 words with a 'Key facts' list and an 'Open questions' list. Do not repeat the marketplace overview already produced.
+
+**Done**
+
+2026-12-27 20:50 UTC, cost not known
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash, meta/muse-ember (4 calls): tokens not reported. Known cost $0.0070; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0070.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else. What it cost could not be read.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/3850
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"x402 is the only one of the five with clearly documented per-call pricing in public docs: its protocol itself is described as having **zero protocol fees**, with users paying only nominal network fees, and some implementations/documentation show fee-free mainnets plus about **$0.001** minimum-style payments on test or low-cost flows[1][2][3]. The others are mostly settlement or trust layers rather than publicly posted usage-priced rails, so exact per-call pricing is either not stated or is unverified in public docs[4][5][6].\\n\\n## Key facts\\n\\n- **x402**: An open protocol that uses HTTP **402 Payment Required** to let APIs and autonomous agents request and settle payment inline; public docs say it is production-ready and has processed millions of transactions[1][2]. \\n- **x402 pricing**: Public docs emphasize **zero protocol fees** and “nominal payment network fees”; some docs show fee-free mainnet support and examples around **$0.001** minimum payments or gas-level costs, depending on chain and implementation[1][2][3]. \\n- **x402 settlement**: Settlement is onchain and depends on the chosen network/asset, with docs listing Base and Solana support and fee-free transaction handling at the protocol layer[2][3]. \\n- **AP2**: Google’s Agent Payments Protocol is a **mandate/authorization layer** that records what the user approved and can work across payment methods; it is not itself a settlement rail[7][4][5]. \\n- **AP2 status**: Public sources describe AP2 as open and, as of 2026, donated to the FIDO Alliance or used in standards work; that indicates active standardization rather than a standalone settlement network[7][4]. \\n- **Stripe ACP**: Stripe/OpenAI’s Agentic Commerce Protocol standardizes checkout interactions between an agent and a merchant, with payment handled through Stripe-linked mechanisms such as Shared Payment Token flows[4][5]. \\n- **Stripe ACP status**: Public writeups describe ACP as open-source and in beta or live deployment in Stripe/OpenAI contexts, but the public material does **not** give a stable per-call fee schedule for agent-to-agent settlement[8][4][5]. \\n- **Visa TAP**: Visa Trusted Agent Protocol is a **trust/identity layer** that helps merchants verify agent requests and distinguish them from bots; it is not primarily a settlement protocol[7][4][5]. \\n- **Visa TAP status**: Public sources describe TAP as published and in live/pilot usage inside Visa’s broader Intelligent Commerce stack, but the public docs do not show a standard per-call price for TAP itself[8][4][5]. \\n- **Mastercard Agent Pay**: Mastercard’s program is a network-token and controls layer for agent-initiated transactions, generally tied to card rails rather than a new standalone settlement ledger[7][4][5]. \\n- **Mastercard Agent Pay status**: Public sources describe it as announced, integrated, or piloted in network programs, but not as a separately priced per-call payment rail with public micropricing[8][4][5].\\n\\n## Open questi",
+  "outputs": []
+}
+```
