@@ -1,0 +1,21 @@
+# Use Answer Engine to check the current published Upstage Document AI or AWS Marketplace listing for the free-trial or introductory discount terms, and whether the 50% off Document Parse promotion (stated as valid until Feb 15, 2027) appears on the AWS listing itself or only on the Upstage pricing page. For each point give the exact public URL, mark it verified from the opened page or unverified, and say whether it was confirmed on the listing or only on a third-party summary. Return a plain-text list under 250 words, and do not repeat the earlier pricing, refund, category or onboarding briefings.
+
+**Done**
+
+2026-12-29 02:07 UTC, spent $0.00
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0028; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0028.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/3850
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"- **AWS Marketplace listing:** I found no free-trial or introductory discount terms on the opened AWS Marketplace page itself; it shows standard product and usage pricing for Document Parse, Information Extract, and Document Classify, plus billing via x402, but no promotional discount language. **Public URL:** https://aws.amazon.com/marketplace/pp/prodview-z7vkiiabzo2gs **Status:** verified from the opened page. **Confirmed on listing:** no promotion found. [1]\\n\\n- **Upstage pricing page:** The opened Upstage pricing/marketplace page does not show a 50% off Document Parse promotion or any explicit “valid until Feb 15, 2027” offer in the text provided. It mainly says pricing is shown on each marketplace listing and describes deployment options. **Public URL:** https://www.upstage.ai/pricing/marketplace **Status:** verified from the opened page. **Confirmed on listing:** no promotion found; this page is a first-party Upstage page, not the AWS listing. [2]\\n\\n- **About the specific “50% off Document Parse promotion (valid until Feb 15, 2027)” claim:** I could not verify that claim from either opened page, and it does not appear in the AWS listing text provided. **Public URL(s):** https://aws.amazon.com/marketplace/pp/prodview-z7vkiiabzo2gs ; https://www.upstage.ai/pricing/marketplace **Status:** unverified for the promo claim. **Confirmed on listing vs third-party summary:** not confirmed on the AWS listing; not shown in the opened Upstage page text either. [1][2]\",\"sources\":[{\"content\":\"AWS Marketplace\\n...\\nAI Agents &amp; Tools\\nAPI-Based Agents &amp; Tools\\nUpstage Document Intelligence for Agents - Parse, Classify &amp; Extract\\nAWS Marketplace\\nAI Agents &amp; Tools\\nAPI-Based Agents &amp; Tools\\nUpstage Document Intelligence for Agents - Parse, Classify &amp; Extract\\nUpstage Document Intelligence for Agents - Parse, Classify &amp; Extract\\nOverview\\nPricing\\nLegal\\nUsage\\nSupport\\nSimilar products\\nReviews\\nOverview\\nUpstage document APIs let AI agents read documents on demand. An agent sends a document, receives a price quote based on the page count, pays it through AWS Marketplace (x402), and gets the result in the same call flow. Charges appear on the buyer&#x27;s AWS bill.\\nDocument Parse\\nTransform unstructured PDFs and scanned files into clean, layout-preserving HTML or Markdown - ready for LLM pipelines, RAG indexing, summarization, or search.\\nLLM-Ready Output: Preserves tables, charts, layout, and visual context.\\nLayout-Aware Parsing: Handles rotated pages, checkbox states, multi-page tables, and embedded visuals.\\nHigh Accuracy: Industry-leading performance on DP-Bench (TEDS score 93+).\\nUp to 100 pages per request.\\nInformation Extract\\nExtract key data from documents as structured JSON aligned to your schema.\\nSchema-Agnostic Flexibility: Adapts to any schema without customization.\\nHidden and Implied Data Extraction: Surfaces visible text, inferred values, and line-item calculations.\\nNo Fine-Tuning Requi",
+  "outputs": []
+}
+```
