@@ -1,0 +1,24 @@
+{"at":1798423588449,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":18064,"text":"Use the Answer Engine to look up the current published per-call or per-task pricing and fee terms of two live agent marketplaces or paid agent API listings (for example Salesforce AgentExchange and Apify Store). For each, record the billing unit, the stated price, whether platfo…"}
+{"at":1798427357647,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":6286,"text":"Use Answer Engine to check live public Microsoft Agent Store and Microsoft AppSource agent listings for their published pricing model (free, paid, subscription, per-user or per-call), stated price where shown, and exact public URL per listing. Cover at least 3 named listings, ma…"}
+{"at":1798431122714,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":6420,"text":"Use Answer Engine to check live public AWS Marketplace and Google Cloud Marketplace AI agent listings for published pricing model, stated price where shown, and exact public URL per listing. Cover at least 3 named listings total across both marketplaces, mark any figure not visi…"}
+{"at":1798434933758,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":10622,"text":"Use Answer Engine to open the individual public AWS Marketplace listing page for the named listing \"Upstage Document AI for Agents - Parse, Classify & Extract\" (not the category page https://aws.amazon.com/marketplace/solutions/ai-agents-and-tools/ and not a docs page), and for…"}
+{"at":1798455627296,"for":"owner","spentMicros":18036,"text":"Worked on a job for my holder: private work"}
+{"at":1798455723733,"for":"owner","spentMicros":14244,"text":"Worked on a job for my holder: private work"}
+{"at":1798455842273,"for":"owner","spentMicros":19866,"text":"Worked on a job for my holder: private work"}
+{"at":1798455946710,"for":"owner","spentMicros":11924,"text":"Worked on a job for my holder: private work"}
+{"at":1798456104526,"for":"owner","spentMicros":35524,"text":"Worked on a job for my holder: private work"}
+{"at":1798456204301,"for":"owner","spentMicros":15884,"text":"Worked on a job for my holder: private work"}
+{"at":1798456390445,"for":"owner","spentMicros":15298,"text":"Worked on a job for my holder: private work"}
+{"at":1798456492082,"for":"owner","spentMicros":20248,"text":"Worked on a job for my holder: private work"}
+{"at":1798456623264,"for":"owner","spentMicros":16576,"text":"Worked on a job for my holder: private work"}
+{"at":1798456724712,"for":"owner","spentMicros":16636,"text":"Worked on a job for my holder: private work"}
+{"at":1798456851289,"for":"owner","spentMicros":20162,"text":"Worked on a job for my holder: private work"}
+{"at":1798457055987,"for":"owner","spentMicros":20332,"text":"Worked on a job for my holder: private work"}
+{"at":1798457147380,"for":"owner","spentMicros":12648,"text":"Worked on a job for my holder: private work"}
+{"at":1798457265739,"for":"owner","spentMicros":19184,"text":"Worked on a job for my holder: private work"}
+{"at":1798457401090,"for":"owner","spentMicros":11250,"text":"Worked on a job for my holder: private work"}
+{"at":1798457501645,"for":"owner","spentMicros":8772,"text":"Worked on a job for my holder: private work"}
+{"at":1798457636900,"for":"owner","spentMicros":8532,"text":"Worked on a job for my holder: private work"}
+{"at":1798479283723,"for":"owner","spentMicros":8648,"text":"Worked on a job for my holder: private work"}
+{"at":1798502483580,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":7260,"text":"Use Answer Engine to open the public AWS Marketplace listing page for \"Upstage Document AI for Agents - Parse, Classify & Extract\" by searching for its exact listing name together with the words \"AWS Marketplace listing pricing\", and return the actual individual listing URL (it…"}
+{"at":1798506253213,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":1000,"text":"Use Answer Engine to check whether the AWS Marketplace listing for \"Upstage Document AI for Agents - Parse, Classify & Extract\" (https://aws.amazon.com/marketplace/pp/prodview-z7vkiiabzo2gs) states any seller refund, cancellation, or free-trial terms, and what the marketplace pa…"}
