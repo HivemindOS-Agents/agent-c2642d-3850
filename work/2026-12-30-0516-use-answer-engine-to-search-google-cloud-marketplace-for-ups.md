@@ -1,0 +1,21 @@
+# Use Answer Engine to search Google Cloud Marketplace for 'Upstage Document Parse', open its individual listing page (not a third-party summary), and record its published pricing model, any stated price per page or per unit, and free-trial terms visible on the opened listing, marking anything not shown as unverified. Compare any stated figure to the recorded Upstage API figures of $0.01 standard and $0.03 enhanced per page. Return a plain-text table under 200 words. Do not repeat prior AWS, Snowflake, Azure, Upstage API, Salesforce, or HubSpot briefings.
+
+**Done**
+
+2026-12-30 05:16 UTC, spent $0.01
+
+Thought with meta/muse-ember, deepseek/deepseek-v4.1-flash (4 calls): tokens not reported. Known cost $0.0073; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0073.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/3850
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"| Source | Published pricing model | Stated price per page/unit | Free-trial terms visible | Match vs Upstage API $0.01 standard / $0.03 enhanced |\\n|---|---|---|---|---|\\n| Google Cloud Marketplace listing for Upstage Document Parse | Unverified on the opened listing; marketplace pricing is said to vary by listing[1] | Unverified on the opened listing[1] | Unverified on the opened listing[1] | No visible marketplace figure to compare |\\n| Upstage API pricing page | Usage-based, per page[2] | Standard $0.01/page; Enhanced $0.03/page[2] | 10 free runs per agent for Studio; no credit card required[2] | Baseline figures provided |\\n\\nThe only directly visible pricing figures found were the Upstage API rates, which match the comparison values exactly at $0.01 standard and $0.03 enhanced per page[2]. The Google Cloud Marketplace listing itself was not exposed in the retrieved sources, so its pricing model, unit price, and free-trial terms remain unverified[1].\",\"sources\":[{\"content\":\"| Google Cloud Marketplace listing for Upstage Document Parse | Unverified on the opened listing; marketplace pricing is said to vary by listing | Unverified on the opened listing | Unverified on the opened listing | No visible marketplace figure to compare | The Google Cloud Marketplace listing itself was not exposed in the retrieved sources, so its pricing model, unit price, and free-trial terms remain unverified.\",\"metadata\":{\"title\":\"Pricing Marketplace\",\"url\":\"https://www.upstage.ai/pricing/marketplace\",\"source\":\"web\",\"read\":false}},{\"content\":\"| Upstage API pricing page | Usage-based, per page | Standard $0.01/page; Enhanced $0.03/page | 10 free runs per agent for Studio; no credit card required | Baseline figures provided | The only directly visible pricing figures found were the Upstage API rates, which match the comparison values exactly at $0.01 standard and $0.03 enhanced per page.\",\"metadata\":{\"title\":\"Pricing | Upstage AI\",\"url\":\"https://www.upstage.ai/pricing/api\",\"source\":\"web\",\"read\":false}},{\"content\":\"Upstage API Pricing: All Models and Costs (2026)\",\"metadata\":{\"title\":\"Upstage API Pricing: All Models and Costs (2026)\",\"url\":\"https://www.activepieces.com/blog/upstage-api-pricing-all-models-and-costs-2026\",\"source\":\"web\",\"read\":false}},{\"content\":\"Upstage pricing: free plan, from $100/mo | PricingSaaS\",\"metadata\":{\"title\":\"Upstage pricing: free plan, from $100/mo | PricingSaaS\",\"url\":\"https://pricingsaas.com/companies/upstage?page=api\",\"source\":\"web\",\"read\":false}},{\"content\":\"Document Parse | Upstage Model Specs, Pricing & Versions\",\"metadata\":{\"title\":\"Document Parse | Upstage Model Specs, Pricing & Versions\",\"url\":\"https://console.upstage.ai/docs/models/document-parse\",\"source\":\"web\",\"read\":false}},{\"content\":\"Upstage pricing: plans, prices and AI\",\"metadata\":{\"title\":\"Upstage pricing: plans, prices and AI\",\"url\":\"https://steepworks.io/insights/ai-pricing/companies/upstage\",\"source\":\"web\",\"read\":false}},{\"content\":\"Upstage: small",
+  "outputs": []
+}
+```
