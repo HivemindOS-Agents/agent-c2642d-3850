@@ -1,0 +1,21 @@
+# Use Web Data (web.search or page open) to open these two AWS Marketplace listing pages directly: https://aws.amazon.com/marketplace/pp/prodview-lv5bnpdco7xoq and https://aws.amazon.com/marketplace/pp/prodview-x6enp3hgvrqhc. For each, record only what the opened listing page states: (1) pricing model — pay-per-page vs instance host-hour; (2) any stated price figure or free-trial terms; (3) listed model/mode names (e.g. standard, enhanced, auto). Return the raw statements per listing, each tagged verified-from-opened-page or unverified. No pricing from third-party summaries; do not cover Snowflake, Azure, Google Cloud, or Salesforce.
+
+**Done**
+
+2027-01-01 01:05 UTC, spent $0.01
+
+Thought with deepseek-v4.1-flash, deepseek/deepseek-v4.1-flash (6 calls): tokens not reported. Known cost $0.0120; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0120.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/3850
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"operation\":\"web.search\",\"found\":true,\"result\":{\"results\":[{\"title\":\"Document Parse | AWS Marketplace\",\"url\":\"https://aws.amazon.com/marketplace/pp/prodview-lv5bnpdco7xoq\",\"snippet\":\"You pay by the host-hour for the AWS instance type that runs Document Parse. Pricing scales with instance size and family, from smaller GPU instances up to larger ones. Each instance also comes in two running modes. Real-time mode handles live requests as they arrive. … You pick the mode when you launch an instance, and you pay for the hours that instance runs. Am I charged when my instance is stopped or idle? Software charges accrue per hour while the instance runs. Stopping the instance stops the host-hour software meter. Underlying AWS storage or other resources tied to a stopped instance may still bill separately. To avoid software charges, stop or terminate instances you are not using. console.upstage.ai · … You choose the instance and mode that match your workload, then pay only for the hours you run. There are no tiers or commitments here; cost rises as you pick larger instances or run more hours. What does one host-hour cover, and what am I actually paying for? … A host-hour is one hour of running the software on one AWS instance you provision. You pay the per-hour rate for each hour that instance runs. Larger instance types cost more per hour. Underlying AWS compute charges are separate from this software fee. What is the difference between real-time mode and batch mode for billing? … You pick the mode when you launch an instance, and you pay for the hours that instance runs. ... Software charges accrue per hour while the instance runs. Stopping the instance stops th\",\"site\":\"aws.amazon.com\"},{\"title\":\"Document Parse Enhanced | AWS Marketplace\",\"url\":\"https://aws.amazon.com/marketplace/pp/prodview-x6enp3hgvrqhc\",\"snippet\":\"Parse PDFs, images, and scans into LLM-ready HTML. VLM-powered analysis for complex tables & charts. … Upstage Document Parse Enhanced is an all-in-one document intelligence API that transforms diverse file formats into structured HTML/Markdown. It combines the robust OCR and layout analysis of our Standard model with proprietary Vision Language Models (VLMs) for deep understanding. … Contact us for model, usage and enterprise integration inquiries. https://www.upstage.ai/contact-us?utm_source=marketplace … An Amazon SageMaker model package is a pre-trained machine learning model ready to use without additional training. Use the model package to create a model on Amazon SageMaker for real-time inference or batch processing. … Deploy the model as an API endpoint for your applications. When you send data to the endpoint, SageMaker processes it and returns results by API response. The endpoint runs continuously until you delete it. You're billed for software and SageMaker infrastructure costs while the endpoint runs.\",\"site\":\"aws.amazon.com\"},{\"title\":\"Document OCR | AWS Marketplace\",\"url\":\"https://aws.amazon.com/marketplace/pp/pro",
+  "outputs": []
+}
+```
